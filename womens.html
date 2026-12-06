@@ -4,29 +4,57 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Women's Collection | Vajraxe</title>
-  <meta name="description" content="Shop the exclusive Vajraxe Women's Collection. Elegant luxury watches crafted for the modern woman." />
+  <meta name="description" content="Shop the exclusive Vajraxe Women's Collection. Elegant square rose dial stainless steel analog watches crafted for the modern Indian woman." />
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Women's Collection | Vajraxe">
+  <meta property="og:description" content="Shop the exclusive Vajraxe Women's Collection. Free Pan-India Shipping &amp; Cash on Delivery Available.">
+  <meta property="og:image" content="products/images/category_womens.webp">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Vajraxe Women's Watch Collection",
+    "description": "Refined square dial quartz watches for women.",
+    "url": "https://f9xr.github.io/VajraXe/womens.html"
+  }
+  </script>
   <link rel="icon" type="image/webp" href="logo.webp">
   <link rel="stylesheet" href="styles.css" />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
     .page-header {
-      padding: 10rem 4rem 4rem 4rem;
+      padding: 9.5rem 4rem 4.5rem 4rem;
       text-align: center;
-      background: var(--bg-dark);
+      background: radial-gradient(circle at 50% 35%, rgba(28, 30, 34, 0.55) 0%, #050506 75%);
+    }
+    .page-header .eyebrow {
+      color: var(--gold);
+      margin-bottom: 0.75rem;
     }
     .page-header h1 {
       font-family: var(--font-heading);
-      font-size: 4rem;
+      font-size: clamp(2.2rem, 5vw, 4rem);
       font-weight: 300;
       color: #fff;
+      letter-spacing: 0.12em;
+    }
+    .page-header-sub {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      margin-top: 0.75rem;
+      letter-spacing: 0.08em;
     }
     .collection-page-section {
-      padding: 4rem;
+      padding: 4.5rem 4rem 6rem 4rem;
       background: #fff;
-      min-height: 50vh;
+      min-height: 55vh;
       background-image: linear-gradient(rgba(0,0,0,0.03) 1px, transparent 1px), 
                         linear-gradient(90deg, rgba(0,0,0,0.03) 1px, transparent 1px);
       background-size: 40px 40px;
+    }
+    @media (max-width: 768px) {
+      .page-header { padding: 7.5rem 1.5rem 3rem 1.5rem; }
+      .collection-page-section { padding: 3rem 1.5rem 4.5rem 1.5rem; }
     }
   </style>
 </head>
@@ -34,7 +62,7 @@
   
   <header class="topbar">
     <div class="brand">
-      <img src="logo.webp" alt="Vajraxe" class="brand-logo" />
+      <a href="index.html"><img src="logo.webp" alt="Vajraxe" class="brand-logo" /></a>
       <div>
         <p class="eyebrow">Vajraxe</p>
         <p class="brand-subtitle"><a href="index.html" style="color:inherit;text-decoration:none;">Indestructible Luxury</a></p>
@@ -43,28 +71,47 @@
     <nav class="desktop-nav">
       <a href="index.html">Home</a>
       <a href="mens.html">Men's</a>
-      <a href="womens.html">Women's</a>
+      <a href="womens.html" style="color: var(--gold);">Women's</a>
+      <a href="index.html#testimonials">Reviews</a>
     </nav>
-    <button class="menu-toggle" aria-label="Open navigation">Menu</button>
+    <div class="topbar-actions">
+      <button class="nav-cart-btn" type="button" aria-label="Open shopping bag">Bag (<span class="cart-count">0</span>)</button>
+      <button class="menu-toggle" type="button" aria-label="Open navigation">Menu</button>
+    </div>
   </header>
 
+  <nav class="mobile-nav" aria-label="Mobile Navigation">
+    <a href="index.html">Home</a>
+    <a href="mens.html">Men's Collection</a>
+    <a href="womens.html">Women's Collection</a>
+    <a href="index.html#testimonials">Reviews</a>
+  </nav>
+
   <div class="page-header">
+    <p class="eyebrow hero-anim-up">FOR HER · ROSE EDITION</p>
     <h1 class="hero-anim-up">WOMEN'S COLLECTION</h1>
+    <p class="page-header-sub hero-anim-up">Free Pan-India Shipping · Cash on Delivery Available</p>
   </div>
+
+  <hr class="premium-divider">
 
   <section class="collection-page-section">
     <div class="product-grid" style="max-width: 1400px; margin: 0 auto;">
       
       <!-- AKS Rose Dial -->
-      <div class="product-card reveal">
+      <div class="product-card reveal" data-product-id="aks-rose-dial">
         <div class="product-image-wrapper">
-          <img src="products/images/AKS Rose Dial DB Square Rose Women Wrist Watch.webp" alt="AKS Rose Dial Watch" class="product-img">
+          <img src="products/images/AKS Rose Dial DB Square Rose Women Wrist Watch.webp" alt="AKS Rose Dial DB Square Rose Women Wrist Watch" class="product-img">
         </div>
         <div class="product-info">
-          <p class="product-eyebrow">4.1 ★ RATING</p>
+          <p class="product-eyebrow">4.1 ★ RATING · ELEGANCE</p>
           <h3 class="product-name">AKS Rose Dial DB Square</h3>
+          <p class="product-specs-mini">34 mm Square Dial · White Dial · Stainless Steel · India</p>
           <p class="product-price">₹799</p>
-          <button class="btn-outline product-btn">ADD TO CART</button>
+          <div class="product-actions-row">
+            <button class="btn-details" type="button" data-quick-view="aks-rose-dial">DETAILS</button>
+            <button class="btn-outline product-btn" type="button" data-add-to-cart="aks-rose-dial">ADD TO CART</button>
+          </div>
         </div>
       </div>
 
@@ -76,18 +123,20 @@
     <div class="footer-container">
       <div class="footer-brand">
         <h2 style="font-family: var(--font-heading); margin-bottom: 0.5rem; letter-spacing: 2px;">VAJRAXE</h2>
-        <p>Indestructible Luxury. Precision in every second.</p>
+        <p>Indestructible Luxury. Precision in every second. Free Pan-India Shipping &amp; Cash on Delivery Available.</p>
       </div>
       <div class="footer-links">
         <div class="footer-col">
           <h4>Collections</h4>
-          <a href="mens.html">Men's</a>
-          <a href="womens.html">Women's</a>
+          <a href="mens.html">Men's Watches</a>
+          <a href="womens.html">Women's Watches</a>
+          <a href="index.html#collection">Special Additions</a>
         </div>
         <div class="footer-col">
-          <h4>Company</h4>
-          <a href="#">Our Story</a>
-          <a href="#">Contact Us</a>
+          <h4>Explore</h4>
+          <a href="index.html#precision">Craftsmanship</a>
+          <a href="index.html#crafted">Performance</a>
+          <a href="index.html#testimonials">Client Reviews</a>
         </div>
       </div>
     </div>

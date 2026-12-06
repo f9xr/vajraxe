@@ -4,29 +4,57 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Men's Collection | Vajraxe</title>
-  <meta name="description" content="Shop the exclusive Vajraxe Men's Collection. Premium luxury watches crafted for the modern man." />
+  <meta name="description" content="Shop the exclusive Vajraxe Men's Collection. Premium stainless steel, day &amp; date, and classic analog luxury watches crafted for the modern Indian gentleman." />
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Men's Collection | Vajraxe">
+  <meta property="og:description" content="Shop the exclusive Vajraxe Men's Collection. Free Pan-India Shipping &amp; Cash on Delivery Available.">
+  <meta property="og:image" content="products/images/category_mens.webp">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Vajraxe Men's Watch Collection",
+    "description": "Precision quartz and stainless steel analog watches for men.",
+    "url": "https://f9xr.github.io/VajraXe/mens.html"
+  }
+  </script>
   <link rel="icon" type="image/webp" href="logo.webp">
   <link rel="stylesheet" href="styles.css" />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
     .page-header {
-      padding: 10rem 4rem 4rem 4rem;
+      padding: 9.5rem 4rem 4.5rem 4rem;
       text-align: center;
-      background: var(--bg-dark);
+      background: radial-gradient(circle at 50% 35%, rgba(28, 30, 34, 0.55) 0%, #050506 75%);
+    }
+    .page-header .eyebrow {
+      color: var(--gold);
+      margin-bottom: 0.75rem;
     }
     .page-header h1 {
       font-family: var(--font-heading);
-      font-size: 4rem;
+      font-size: clamp(2.2rem, 5vw, 4rem);
       font-weight: 300;
       color: #fff;
+      letter-spacing: 0.12em;
+    }
+    .page-header-sub {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      margin-top: 0.75rem;
+      letter-spacing: 0.08em;
     }
     .collection-page-section {
-      padding: 4rem;
+      padding: 4.5rem 4rem 6rem 4rem;
       background: #fff;
-      min-height: 50vh;
+      min-height: 55vh;
       background-image: linear-gradient(rgba(0,0,0,0.03) 1px, transparent 1px), 
                         linear-gradient(90deg, rgba(0,0,0,0.03) 1px, transparent 1px);
       background-size: 40px 40px;
+    }
+    @media (max-width: 768px) {
+      .page-header { padding: 7.5rem 1.5rem 3rem 1.5rem; }
+      .collection-page-section { padding: 3rem 1.5rem 4.5rem 1.5rem; }
     }
   </style>
 </head>
@@ -34,7 +62,7 @@
   
   <header class="topbar">
     <div class="brand">
-      <img src="logo.webp" alt="Vajraxe" class="brand-logo" />
+      <a href="index.html"><img src="logo.webp" alt="Vajraxe" class="brand-logo" /></a>
       <div>
         <p class="eyebrow">Vajraxe</p>
         <p class="brand-subtitle"><a href="index.html" style="color:inherit;text-decoration:none;">Indestructible Luxury</a></p>
@@ -42,68 +70,99 @@
     </div>
     <nav class="desktop-nav">
       <a href="index.html">Home</a>
-      <a href="mens.html">Men's</a>
+      <a href="mens.html" style="color: var(--gold);">Men's</a>
       <a href="womens.html">Women's</a>
+      <a href="index.html#testimonials">Reviews</a>
     </nav>
-    <button class="menu-toggle" aria-label="Open navigation">Menu</button>
+    <div class="topbar-actions">
+      <button class="nav-cart-btn" type="button" aria-label="Open shopping bag">Bag (<span class="cart-count">0</span>)</button>
+      <button class="menu-toggle" type="button" aria-label="Open navigation">Menu</button>
+    </div>
   </header>
 
+  <nav class="mobile-nav" aria-label="Mobile Navigation">
+    <a href="index.html">Home</a>
+    <a href="mens.html">Men's Collection</a>
+    <a href="womens.html">Women's Collection</a>
+    <a href="index.html#testimonials">Reviews</a>
+  </nav>
+
   <div class="page-header">
+    <p class="eyebrow hero-anim-up">FOR HIM · QUARTZ PRECISION</p>
     <h1 class="hero-anim-up">MEN'S COLLECTION</h1>
+    <p class="page-header-sub hero-anim-up">Free Pan-India Shipping · Cash on Delivery Available</p>
   </div>
+
+  <hr class="premium-divider">
 
   <section class="collection-page-section">
     <div class="product-grid" style="max-width: 1400px; margin: 0 auto;">
       
       <!-- Glazba Premium -->
-      <div class="product-card reveal">
+      <div class="product-card reveal" data-product-id="glazba-black-dial">
         <div class="product-image-wrapper">
-          <img src="products/images/Glazba Premium Black Dial Stainless Steel Analog Watch.webp" alt="Glazba Premium Watch" class="product-img">
+          <img src="products/images/Glazba Premium Black Dial Stainless Steel Analog Watch.webp" alt="Glazba Premium Black Dial Stainless Steel Analog Watch for Men" class="product-img">
         </div>
         <div class="product-info">
-          <p class="product-eyebrow">4.2 ★ RATING</p>
+          <p class="product-eyebrow">4.2 ★ RATING · STEEL PRO</p>
           <h3 class="product-name">Glazba Premium Black Dial</h3>
+          <p class="product-specs-mini">Stainless Steel Strap &amp; Case · Day &amp; Date · Quartz · India</p>
           <p class="product-price">₹899</p>
-          <button class="btn-outline product-btn">ADD TO CART</button>
+          <div class="product-actions-row">
+            <button class="btn-details" type="button" data-quick-view="glazba-black-dial">DETAILS</button>
+            <button class="btn-outline product-btn" type="button" data-add-to-cart="glazba-black-dial">ADD TO CART</button>
+          </div>
         </div>
       </div>
       
       <!-- Attracktive New Look -->
-      <div class="product-card reveal" style="transition-delay: 0.1s;">
+      <div class="product-card reveal" style="transition-delay: 0.1s;" data-product-id="attracktive-new-look">
         <div class="product-image-wrapper">
-          <img src="products/images/Attracktive New Look Mens Analog watch.webp" alt="Attracktive New Look Watch" class="product-img">
+          <img src="products/images/Attracktive New Look Mens Analog watch.webp" alt="Attracktive New Look Mens Analog watch by Spencher" class="product-img">
         </div>
         <div class="product-info">
-          <p class="product-eyebrow">4.1 ★ RATING</p>
+          <p class="product-eyebrow">4.1 ★ RATING · BY SPENCHER</p>
           <h3 class="product-name">Attracktive New Look</h3>
+          <p class="product-specs-mini">32 mm Dial · Stainless Steel · Additional Strap Included</p>
           <p class="product-price">₹799</p>
-          <button class="btn-outline product-btn">ADD TO CART</button>
+          <div class="product-actions-row">
+            <button class="btn-details" type="button" data-quick-view="attracktive-new-look">DETAILS</button>
+            <button class="btn-outline product-btn" type="button" data-add-to-cart="attracktive-new-look">ADD TO CART</button>
+          </div>
         </div>
       </div>
       
       <!-- Stainless Steel Chain -->
-      <div class="product-card reveal" style="transition-delay: 0.2s;">
+      <div class="product-card reveal" style="transition-delay: 0.2s;" data-product-id="stainless-steel-chain">
         <div class="product-image-wrapper">
-          <img src="products/images/Stainless Steel Chain Wrist Watches For boy And Men Watch.webp" alt="Stainless Steel Chain Watch" class="product-img">
+          <img src="products/images/Stainless Steel Chain Wrist Watches For boy And Men Watch.webp" alt="Stainless Steel Chain Wrist Watches For boy And Men Watch" class="product-img">
         </div>
         <div class="product-info">
-          <p class="product-eyebrow">4.2 ★ RATING</p>
+          <p class="product-eyebrow">4.2 ★ RATING · AQUA SERIES</p>
           <h3 class="product-name">Stainless Steel Chain</h3>
+          <p class="product-specs-mini">54 mm Dial · Metal Strap · Date Display · Water Resistant</p>
           <p class="product-price">₹699</p>
-          <button class="btn-outline product-btn">ADD TO CART</button>
+          <div class="product-actions-row">
+            <button class="btn-details" type="button" data-quick-view="stainless-steel-chain">DETAILS</button>
+            <button class="btn-outline product-btn" type="button" data-add-to-cart="stainless-steel-chain">ADD TO CART</button>
+          </div>
         </div>
       </div>
       
       <!-- HMXT-109 Brazen Blue -->
-      <div class="product-card reveal" style="transition-delay: 0.3s;">
+      <div class="product-card reveal" style="transition-delay: 0.3s;" data-product-id="hmxt-brazen-blue">
         <div class="product-image-wrapper">
-          <img src="products/images/HMXT-109 Day n Date Series Brazen Blue Analog Watches.webp" alt="HMXT-109 Brazen Blue" class="product-img">
+          <img src="products/images/HMXT-109 Day n Date Series Brazen Blue Analog Watches.webp" alt="HMXT-109 Day n Date Series Brazen Blue Analog Watch" class="product-img">
         </div>
         <div class="product-info">
-          <p class="product-eyebrow">4.1 ★ RATING</p>
-          <h3 class="product-name">HMXT Brazen Blue</h3>
+          <p class="product-eyebrow">4.1 ★ RATING · HMXT FASHION</p>
+          <h3 class="product-name">HMXT-109 Brazen Blue</h3>
+          <p class="product-specs-mini">43 mm Dial · Day &amp; Date · Colorblock · Water Resistant</p>
           <p class="product-price">₹599</p>
-          <button class="btn-outline product-btn">ADD TO CART</button>
+          <div class="product-actions-row">
+            <button class="btn-details" type="button" data-quick-view="hmxt-brazen-blue">DETAILS</button>
+            <button class="btn-outline product-btn" type="button" data-add-to-cart="hmxt-brazen-blue">ADD TO CART</button>
+          </div>
         </div>
       </div>
 
@@ -115,18 +174,20 @@
     <div class="footer-container">
       <div class="footer-brand">
         <h2 style="font-family: var(--font-heading); margin-bottom: 0.5rem; letter-spacing: 2px;">VAJRAXE</h2>
-        <p>Indestructible Luxury. Precision in every second.</p>
+        <p>Indestructible Luxury. Precision in every second. Free Pan-India Shipping &amp; Cash on Delivery Available.</p>
       </div>
       <div class="footer-links">
         <div class="footer-col">
           <h4>Collections</h4>
-          <a href="mens.html">Men's</a>
-          <a href="womens.html">Women's</a>
+          <a href="mens.html">Men's Watches</a>
+          <a href="womens.html">Women's Watches</a>
+          <a href="index.html#collection">Special Additions</a>
         </div>
         <div class="footer-col">
-          <h4>Company</h4>
-          <a href="#">Our Story</a>
-          <a href="#">Contact Us</a>
+          <h4>Explore</h4>
+          <a href="index.html#precision">Craftsmanship</a>
+          <a href="index.html#crafted">Performance</a>
+          <a href="index.html#testimonials">Client Reviews</a>
         </div>
       </div>
     </div>
